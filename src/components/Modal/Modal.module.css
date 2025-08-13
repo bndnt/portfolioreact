@@ -1,0 +1,91 @@
+.modal {
+  position: fixed;
+  opacity: 0;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+  transition: all 0.9s ease;
+  left: 50%;
+  top: 50%;
+  box-shadow: 5px 10px 150px black;
+  border-radius: 15px;
+  padding: 30px;
+  background-color: white;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+.modal.open {
+  opacity: 1;
+  width: 500px;
+  height: 300px;
+}
+.modalCloseBtn {
+  margin: 0 0 0 auto;
+  width: 35px;
+  height: 35px;
+  background-image: url(../../../public/icons/close.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 80%;
+  border-radius: 50%;
+  border: 1px solid black;
+  background-color: black;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+  display: block;
+  margin: 0 0 0 auto;
+}
+.modalCloseBtn:hover {
+  background-color: #4824ff;
+  filter: drop-shadow(0px 0px 50px #4824ff);
+}
+.modalHeader {
+  color: #4824ff;
+  font-size: 32px;
+}
+.modalText {
+  font-size: 20px;
+}
+.modalList {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0 0;
+  width: 100%;
+}
+.modalList li {
+}
+.modalIconsLink {
+  width: 100%;
+  height: 40px;
+  background: black;
+  padding: 10px 25px;
+  color: white;
+  border-radius: 30px;
+  display: block;
+  cursor: pointer;
+  display: flex;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 150px;
+  transition: 0.3s ease-in-out;
+}
+.modalIconsLink:hover {
+  background-color: #4824ff;
+}
+.modalIconsLink.headerFacebook {
+  margin-right: 20px;
+}
+.modalIconsLink.headerInstagram {
+  margin-right: 20px;
+}
+.modalIcon {
+  width: 40px;
+  height: 40px;
+}
+.modalIcon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

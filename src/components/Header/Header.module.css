@@ -1,0 +1,102 @@
+.header {
+}
+.headerNav {
+  display: flex;
+  height: 100px;
+  place-items: center;
+  justify-content: space-between;
+}
+.headerList {
+  display: flex;
+}
+.headerList li a {
+  font-size: 20px;
+  font-weight: 500;
+  margin-right: 15px;
+  transition: 0.3s ease-in-out;
+  color: black;
+}
+.headerList li a:hover {
+  color: #4824ff;
+  filter: drop-shadow(0px 0px 50px #4824ff);
+}
+.headerBtn {
+  height: 55px;
+  width: 222px;
+  border-radius: 55px;
+  background: #4824ff;
+  border: none;
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+  transition: 0.5s ease-in-out;
+  overflow: hidden;
+  margin: 0 20px 0 auto;
+  cursor: pointer;
+  outline: none;
+  position: relative;
+}
+.headerBtn:hover {
+  filter: drop-shadow(0px 0px 50px #4824ff);
+}
+.headerBtn:before {
+  content: "";
+  position: absolute;
+  height: 300px;
+  width: 20px;
+  background: #ffffffbd;
+  filter: blur (2px);
+  transition: 0.3s;
+  transform: rotate(-20deg) translatex(-50px) translateY(-200px);
+}
+.headerBtn:hover:before {
+  transform: rotate(-20deg) translateX(200px);
+}
+.headerIconsList {
+  display: flex;
+}
+.headerSoc {
+}
+.headerIconsLink {
+  height: 45px;
+  width: 45px;
+  display: block;
+  border-radius: 50%;
+  background-color: black;
+  transition: 0.3s;
+  margin-right: 10px;
+  padding: 5px;
+}
+.headerIconsLink.headerFacebook {
+  content: url(../../../public/icons/linkedin.svg);
+}
+.headerIconsLink.headerInstagram {
+  content: url(../../../public/icons/instagram.svg);
+}
+.headerIconsLink:hover {
+  background-color: #4824ff;
+}
+.switch {
+  width: 135px;
+  height: 55px;
+  border-radius: 55px;
+  background-color: #eeebff;
+  overflow: hidden;
+}
+.theme {
+  margin: 2px;
+  width: 51px;
+  height: 51px;
+  border-radius: 55px;
+  background-color: black;
+  filter: invert();
+  transition: 0.5s easy-in-out;
+}
+
+.theme.light {
+  content: url(../../../public/icons/icons8-sun.svg);
+  transition: 0.4s ease-in-out;
+}
+.switch:hover > .theme.light {
+  transform: rotate(90deg);
+}
